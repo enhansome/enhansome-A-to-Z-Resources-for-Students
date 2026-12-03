@@ -48,11 +48,11 @@
                 "id": 574523116,
                 "language": "MDX",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T10:30:12Z",
-                "open_issues": 101,
+                "last_commit": "2026-12-02T17:31:04Z",
+                "open_issues": 102,
                 "owner": "f",
                 "repo": "prompts.chat",
-                "stars": 179033,
+                "stars": 179133,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -92,7 +92,7 @@
                 "open_issues": 43,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74946,
+                "stars": 74954,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:21:31.648Z"
@@ -149,7 +149,7 @@
                     "open_issues": 228,
                     "owner": "jakevdp",
                     "repo": "PythonDataScienceHandbook",
-                    "stars": 50542,
+                    "stars": 50548,
                     "topics": [
                       "jupyter-notebook",
                       "matplotlib",
@@ -202,10 +202,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-13T04:28:36Z",
-                    "open_issues": 173,
+                    "open_issues": 174,
                     "owner": "TheAlgorithms",
                     "repo": "Python",
-                    "stars": 226590,
+                    "stars": 226613,
                     "topics": [
                       "algorithm",
                       "algorithm-competitions",
@@ -261,7 +261,7 @@
                     "open_issues": 4,
                     "owner": "ossu",
                     "repo": "data-science",
-                    "stars": 22471,
+                    "stars": 22479,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:21:31.648Z"
@@ -282,7 +282,7 @@
                     "open_issues": 21,
                     "owner": "afshinea",
                     "repo": "stanford-cs-229-machine-learning",
-                    "stars": 20415,
+                    "stars": 20416,
                     "topics": [
                       "cheatsheet",
                       "cs229",
@@ -312,7 +312,7 @@
                     "open_issues": 48,
                     "owner": "ujjwalkarn",
                     "repo": "Machine-Learning-Tutorials",
-                    "stars": 18398,
+                    "stars": 18406,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -352,7 +352,7 @@
                     "open_issues": 25,
                     "owner": "zziz",
                     "repo": "pwc",
-                    "stars": 15297,
+                    "stars": 15298,
                     "topics": [
                       "code",
                       "cvpr",
@@ -396,7 +396,7 @@
                     "open_issues": 300,
                     "owner": "dair-ai",
                     "repo": "Prompt-Engineering-Guide",
-                    "stars": 80495,
+                    "stars": 80514,
                     "topics": [
                       "agent",
                       "agents",
@@ -426,10 +426,10 @@
                     "language": null,
                     "license": "CC0-1.0",
                     "last_commit": "2025-07-31T02:38:24Z",
-                    "open_issues": 516,
+                    "open_issues": 461,
                     "owner": "Hannibal046",
                     "repo": "Awesome-LLM",
-                    "stars": 27530,
+                    "stars": 27533,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:21:31.648Z"
@@ -447,10 +447,10 @@
                     "language": null,
                     "license": null,
                     "last_commit": "2026-04-08T18:26:44Z",
-                    "open_issues": 16,
+                    "open_issues": 17,
                     "owner": "Mooler0410",
                     "repo": "LLMsPracticalGuide",
-                    "stars": 10217,
+                    "stars": 10218,
                     "topics": [
                       "large-language-models",
                       "natural-language-processing",
@@ -472,8 +472,8 @@
                     "id": 599716050,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T18:55:02Z",
-                    "open_issues": 153,
+                    "last_commit": "2026-12-02T01:56:02Z",
+                    "open_issues": 154,
                     "owner": "promptslab",
                     "repo": "Awesome-Prompt-Engineering",
                     "stars": 6465,
@@ -520,11 +520,11 @@
                     "id": 552661142,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T18:50:26Z",
-                    "open_issues": 805,
+                    "last_commit": "2026-12-03T01:56:00Z",
+                    "open_issues": 808,
                     "owner": "langchain-ai",
                     "repo": "langchain",
-                    "stars": 150252,
+                    "stars": 150318,
                     "topics": [
                       "agents",
                       "ai",
@@ -580,7 +580,7 @@
                     "open_issues": 228,
                     "owner": "jakevdp",
                     "repo": "PythonDataScienceHandbook",
-                    "stars": 50542,
+                    "stars": 50548,
                     "topics": [
                       "jupyter-notebook",
                       "matplotlib",
@@ -789,7 +789,7 @@
                 "open_issues": 22,
                 "owner": "OffcierCia",
                 "repo": "DeFi-Developer-Road-Map",
-                "stars": 10901,
+                "stars": 10903,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -856,11 +856,11 @@
                 "id": 180328715,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T23:07:29Z",
+                "last_commit": "2026-12-02T23:29:30Z",
                 "open_issues": 3,
                 "owner": "pmndrs",
                 "repo": "zustand",
-                "stars": 59113,
+                "stars": 59135,
                 "topics": [
                   "hacktoberfest",
                   "hooks",
@@ -885,11 +885,11 @@
                 "id": 313443335,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T12:29:27Z",
+                "last_commit": "2026-12-03T00:49:50Z",
                 "open_issues": 6,
                 "owner": "pmndrs",
                 "repo": "valtio",
-                "stars": 10251,
+                "stars": 10253,
                 "topics": [
                   "mutable",
                   "proxy",
@@ -1052,7 +1052,7 @@
                     "open_issues": 2,
                     "owner": "getify",
                     "repo": "You-Dont-Know-JS",
-                    "stars": 184856,
+                    "stars": 184848,
                     "topics": [
                       "async",
                       "book",
@@ -1087,7 +1087,7 @@
                     "open_issues": 10,
                     "owner": "leonardomso",
                     "repo": "33-js-concepts",
-                    "stars": 66531,
+                    "stars": 66530,
                     "topics": [
                       "angular",
                       "concepts",
@@ -1246,7 +1246,7 @@
                     "open_issues": 2,
                     "owner": "getify",
                     "repo": "You-Dont-Know-JS",
-                    "stars": 184856,
+                    "stars": 184848,
                     "topics": [
                       "async",
                       "book",
@@ -1281,7 +1281,7 @@
                     "open_issues": 10,
                     "owner": "leonardomso",
                     "repo": "33-js-concepts",
-                    "stars": 66531,
+                    "stars": 66530,
                     "topics": [
                       "angular",
                       "concepts",
@@ -1359,10 +1359,10 @@
                     "language": null,
                     "license": "CC-BY-SA-4.0",
                     "last_commit": "2026-11-07T16:03:02Z",
-                    "open_issues": 27,
+                    "open_issues": 28,
                     "owner": "jwasham",
                     "repo": "coding-interview-university",
-                    "stars": 365282,
+                    "stars": 365334,
                     "topics": [
                       "algorithm",
                       "algorithms",
@@ -1458,10 +1458,10 @@
                     "language": null,
                     "license": "CC-BY-SA-4.0",
                     "last_commit": "2026-11-07T16:03:02Z",
-                    "open_issues": 27,
+                    "open_issues": 28,
                     "owner": "jwasham",
                     "repo": "coding-interview-university",
-                    "stars": 365282,
+                    "stars": 365334,
                     "topics": [
                       "algorithm",
                       "algorithms",
@@ -1546,7 +1546,7 @@
                 "open_issues": 0,
                 "owner": "mathworks",
                 "repo": "awesome-matlab-students",
-                "stars": 782,
+                "stars": 783,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1570,7 +1570,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:00:05.366Z",
+    "last_updated": "2026-12-03T02:12:38.387Z",
     "original_repository_info": {
       "archived": false,
       "description": "🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.",
@@ -1579,10 +1579,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-10-21T16:19:25Z",
-      "open_issues": 70,
+      "open_issues": 72,
       "owner": "dipakkr",
       "repo": "awesome-ai-engineering",
-      "stars": 22669,
+      "stars": 22672,
       "topics": [
         "agentic-ai",
         "ai-agents",
